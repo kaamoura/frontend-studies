@@ -39,9 +39,9 @@ Este espaço tem como objetivo documentar minha evolução técnica e compartilh
 
 ## ✧ Studies
 
-| Componente | Descrição | Tecnologias |
-|---|---|---|
-| Pop-ups | Estudo de interfaces modais e formulários | HTML e CSS |
+| Componente | Tecnologias | Código-fonte | Demonstração |
+|---|---|---|---|
+| Pop-up de novo gasto | HTML e CSS | [Ver código](./popups/novo-gasto/) | [Visualizar interface](https://kaamoura.github.io/frontend-studies/popups/novo-gasto/) |
 
 ---
 
