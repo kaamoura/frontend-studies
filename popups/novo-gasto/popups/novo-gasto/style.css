@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); /* importando fonte quincksand */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap'); /* importando fonte poppins */
+
+/* medidas pag. zeradas */
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* padrão tela 10px */
+html{
+    font-size: 62.5%;
+    font-family: Quicksand;
+}
+
+:root{
+    --azul-claro: #e6e6ff;
+    --azul_escuro: #5047e5;
+    --verde-claro: #cddcd0;
+    --verde-medio: #3c784a;
+    --verde-escuro: #366c43;
+    --amarelo-claro: #e0dac5;
+    --amarelo-claro-rgba: #e0dac58a;
+    --amarelo-medio: #ffeabc;
+    --amarelo-medio-rgba: #faf5e990;
+    --amarelo-escuro: #d6983b;
+    --vermelho-claro: #eedacf;
+    --vermelho-escuro: #f14343;
+    --branco: #ffffff;
+    --cinza: #8a8a8a;
+    --cinza-escuro: #757575;
+}
+
+
+.cadastro-gasto {
+  & .popup {
+    display: flex;
+    flex-flow: column;
+    max-width: 180vw;
+  }
+}
+
+/* ajuste externo ao formulario*/
+.popup{
+    display: none;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--amarelo-medio-rgba);
+    backdrop-filter: blur(2.5px);
+    overflow-y: auto;
+}
+
+/* caixa do pop up */
+.popup-novo_gasto{
+    background-color: var(--branco);
+    display: flex;
+    flex-flow: column;
+    border: 0.2rem solid var(--amarelo-claro-rgba);
+    border-radius:1.5rem ;
+    padding: 1.5rem;
+    gap: 1.5rem;
+}
+
+
+h2{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.usuario-novo-gasto{
+    display: flex;
+    font-size: 1.5rem;
+    justify-content: center;
+
+    & .alteracao-usuario-gasto{
+        padding: 0.5rem;
+        display: flex;
+        gap: 3rem;
+
+        & legend{
+            display:none;
+        }
+
+        & input[type=radio]{
+            display: none;
+        }
+
+        & label[for="pf"]{
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--azul_escuro);
+            background-color: var(--azul-claro);
+            padding: 1rem 4rem;
+            border: 0.1rem solid;
+            border-radius: 1rem;
+            border-color: var(--azul_escuro);
+
+            &:hover{
+                color: var(--branco);
+                background-color:var(--azul_escuro);
+            }
+        }
+
+        & label[for="pj"]{
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--azul_escuro);
+            background-color: var(--azul-claro);
+            padding: 1rem 3rem;
+            border: 0.1rem solid;
+            border-radius: 1rem;
+            border-color: var(--azul_escuro);
+
+            &:hover{
+                color: var(--branco);
+                background-color:var(--azul_escuro);
+            }
+        }
+
+    }
+}
+
+.descricao-gasto{
+    display: flex;
+    flex-flow: column;
+    gap: 0.5rem;
+
+    & input[id="descricao-novo_gasto"]{
+        border: 0.1rem solid var(--amarelo-claro);
+        border-radius: 0.5rem;
+        background-color: var(--amarelo-claro-rgba);
+        padding: 0.5rem;
+        color: var(--cinza-escuro);
+    }
+
+    & label[for="descricao-novo_gasto"]{
+        color: var(--cinza);
+        font-weight: bolder;
+        font-size: 1.2rem;
+    }
+}
+
+.agrupamento-valor_data{
+    display: flex;
+    flex-flow: row;
+    gap: 0.5rem;
+    justify-content: space-between;
+
+    & .valor-gasto{
+        display: flex;
+        flex-flow:column;
+        /* align-items:; */
+
+        & input[id="valor-novo_gasto"]{      
+            border: 0.1rem solid var(--amarelo-claro);
+            border-radius: 0.5rem;
+            background-color: var(--amarelo-claro-rgba);
+            padding: 0.5rem 2rem;
+            color: var(--cinza-escuro);
+        }
+
+        & label[for="valor-novo_gasto"]{
+            color: var(--cinza);
+            font-weight: bolder;
+            font-size: 1.2rem;
+        }
+    }
+
+    & .data-gasto{
+        display: flex;
+        flex-flow:column;     
+
+        & input[id="date-novo_gasto"]{      
+            border: 0.1rem solid var(--amarelo-claro);
+            border-radius: 0.5rem;
+            background-color: var(--amarelo-claro-rgba);
+            padding: 0.5rem 3rem;
+            color: var(--cinza-escuro);
+        }
+
+        & label[for="date-novo_gasto"]{
+            color: var(--cinza);
+            font-weight: bolder;
+            font-size: 1.2rem;
+        }
+    }
+
+}
+
+.categoria-gasto{
+    display: flex;
+    flex-flow: column;
+    gap: 0.5rem;
+
+    & select[id="categoria-novo_gasto"]{
+        border: 0.1rem solid var(--amarelo-claro);
+        border-radius: 0.5rem;
+        background-color: var(--amarelo-claro-rgba);
+        padding: 0.5rem;
+        color: var(--cinza-escuro);
+    }
+
+    & label[for="categoria-novo_gasto"]{
+        color: var(--cinza);
+        font-weight: bolder;
+        font-size: 1.2rem;
+    }
+}
+
+.prioridade-gasto{
+    display: flex;
+    font-size: 1.5rem;
+    justify-content: space-between;
+
+    & .prioridade-novo_gasto{
+        padding: 0.5rem;
+        display: flex;
+        gap: 3rem;
+        font-size: 1.2rem;
+
+        & legend{
+            color: var(--cinza);
+            font-weight: bolder;
+            font-size: 1.2rem;
+        }
+
+        & input[type=radio]{
+            display: none;
+        }
+
+        & label[for="baixo"]{
+            background-color: var(--verde-claro);
+            padding: 0.5rem 2rem;
+            color: var(--verde-escuro);
+            font-weight: bolder;
+            border-radius: 0.5rem;
+
+            &:hover{
+                background-color: var(--verde-escuro);
+                color: var(--branco);
+            }
+        }
+
+        & label[for="medio"]{
+            background-color: var(--amarelo-medio);
+            padding: 0.5rem 2rem;
+            color: var(--amarelo-escuro);
+            font-weight: bolder;
+            border-radius: 0.5rem;
+
+            &:hover{
+                background-color: var(--amarelo-escuro);
+                color: var(--branco);
+            }
+        }
+
+        & label[for="alta"]{
+            background-color: var(--vermelho-claro);
+            padding: 0.5rem 2rem;
+            color: var(--vermelho-escuro);
+            font-weight: bolder;
+            border-radius: 0.5rem;
+
+            &:hover{
+                background-color: var(--vermelho-escuro);
+                color: var(--branco);
+            }
+        }
+
+    }
+}
+
+.tipo_pagamento-gasto{
+    display: flex;
+    flex-flow: column;
+    gap: 0.5rem;
+
+    & select[id="pagamento-novo_gasto"]{
+        border: 0.1rem solid var(--amarelo-claro);
+        border-radius: 0.5rem;
+        background-color: var(--amarelo-claro-rgba);
+        padding: 0.5rem;
+        color: var(--cinza-escuro);
+    }
+
+    & label[for="pagamento-novo_gasto"]{
+        color: var(--cinza);
+        font-weight: bolder;
+        font-size: 1.2rem;
+    }
+}
+
+.parcelamento-gasto{
+    display: flex;
+    flex-flow: column;
+    gap: 0.5rem;
+
+     & input[id="parcelamento-novo_gasto"]{      
+            border: 0.1rem solid var(--amarelo-claro);
+            border-radius: 0.5rem;
+            background-color: var(--amarelo-claro-rgba);
+            padding: 0.5rem 2rem;
+            color: var(--cinza-escuro);
+        }
+
+        & label[for="parcelamento-novo_gasto"]{
+            color: var(--cinza);
+            font-weight: bolder;
+            font-size: 1.2rem;
+        }
+}
+
+.comprovante-gasto{
+
+    margin-right: auto;
+
+    & #comprovante-novo_gasto {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        overflow: hidden;
+    }
+
+    & .botao-comprovante {
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        width: 3rem;
+        height: 3rem;
+        background-color: var(--amarelo-claro-rgba);
+        border: 0.1rem solid var(--amarelo-claro);
+        border-radius: 0.8rem;
+        cursor: pointer;
+    }
+
+    & .botao-comprovante img {
+        width: 1.5rem;
+        height: 1.5rem;
+        object-fit: contain;
+    }
+
+    & label[class="extrato"]{
+        color: var(--cinza);
+        font-weight: bolder;
+    }
+}
+
+.botao-gasto{
+    display: flex;
+    justify-content: end;
+    gap: 1rem;
+
+
+    & .botao_cancelar-novo_gasto{
+        background-color: var(--branco);
+        border: 0.3rem solid var(--amarelo-claro-rgba);
+        border-radius: 1rem;
+        padding: 0.5rem 1rem;
+        color: var(--cinza);
+        font-weight: bolder;
+    }
+
+    & .botao_salvar-novo_gasto{
+        background-color: var(--verde-escuro);
+        border: 0.3rem solid;
+        border-radius: 1rem;
+        padding: 0.8rem 2rem;
+        color: var(--branco);
+        font-weight: bolder;
+    }
+}
