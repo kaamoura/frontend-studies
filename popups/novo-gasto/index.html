@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PopUp Novo Gasto</title>
+    <link rel="stylesheet" href="stylepopup_novo_gasto.css">
+</head>
+<body>
+    <main>
+       
+    </main>
+
+   
+    <aside class="cadastro-gasto">
+        <div class="popup">
+        
+            
+            <form class="popup-novo_gasto">
+               <h2>Novo gasto</h2>
+
+                <div class="usuario-novo-gasto">
+                    <fieldset class="alteracao-usuario-gasto"> <!-- classe para inclusão dos botões de cadastro para cada tipo de usuario -->
+
+                        <legend>Perfil do Usuario</legend>
+
+                        <input type="radio" id="pf" name="tipo-pessoa" value="pf">
+                        <label for="pf">Pessoa Física</label>
+
+                        <input type="radio" id="pj" name="tipo-pessoa" value="pj">
+                        <label for="pj">Pessoa Jurídica</label>
+
+                    </fieldset>
+                </div>
+
+                <div class="descricao-gasto">
+                    <label for="descricao-novo_gasto">Descrição</label>
+                    <input type="text" id="descricao-novo_gasto" name="descricao-gasto"> <!-- input tipo texto, valor em aberto, inclusão pelo usuario -->
+                </div>
+
+                <div class="agrupamento-valor_data">
+                    <div class="valor-gasto">
+                        <label for="valor-novo_gasto">Valor</label>
+                        <input type="number" id="valor-novo_gasto" name="valor-gasto" min="0" step="0.01">
+                    </div>
+
+                    <div class="data-gasto">
+                        <label for="date-novo_gasto">Data</label>
+                        <input type="date" id="date-novo_gasto" name="data-gasto">
+                    </div>
+                </div>
+
+                <div class="categoria-gasto">
+                    <label for="categoria-novo_gasto">Categoria</label>
+                    <select id="categoria-novo_gasto" name="categoria-gasto">
+                        <option value="" selected></option>
+                        <option value="cartao">Cartão</option>
+                        <option value="moradia">Moradia</option>
+                        <option value="mercado">Mercado</option>
+                        <option value="lazer">Lazer</option>
+                        <option value="saude">Saúde</option>
+                        <option value="academia_esporte">Academia e esporte</option>
+                        <option value="assinaturas">Assinaturas</option>
+                        <option value="cuidados_pessoais">Cuidados pessoais</option>
+                        <option value="emprestimos">Empréstimos</option>
+                        <option value="investimentos">Investimentos</option>
+                        <option value="pets">Pets</option>
+                        <option value="educacao">Educação</option>
+                        <option value="Impostos">impostos</option>
+                        <option value="transporte">Transporte</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+
+                <div class="prioridade-gasto">
+                    <fieldset class="prioridade-novo_gasto"> <!-- classe para inclusão dos botões de cadastro para cada tipo de usuario -->
+                        <legend>Prioridade do Gasto</legend>
+
+                        <input type="radio" id="baixo" name="prioridade" value="baixo">
+                        <label for="baixo">Baixa</label>
+
+                        <input type="radio" id="medio" name="prioridade" value="medio">
+                        <label for="medio">Média</label>
+
+                        <input type="radio" id="alta" name="prioridade" value="alta">
+                        <label for="alta">Alta</label>
+
+                    </fieldset>
+                </div>
+                
+                <div class="tipo_pagamento-gasto">
+                    <label for="pagamento-novo_gasto">Tipo de Pagamento</label>
+                    <select id="pagamento-novo_gasto" name="pagamento-gasto">
+                        <option value="" selected></option>
+                        <option value="dinheiro">Dinheiro</option>
+                        <option value="pix">Pix</option>
+                        <option value="cartao_credito">Cartão de crédito</option>
+                        <option value="cartao_debito">Cartão de débito</option>
+                        <option value="boleto">Boleto bancário</option>
+                        <option value="ted">Transferência bancária (TED)</option>
+                        <option value="debito_automatico">Débito automático</option>
+                        <option value="voucher">Vale / Voucher</option>
+                        <option value="vale_alimentacao">Vale-alimentação</option>
+                        <option value="valerefeicao">Vale-refeição</option>
+                        <option value="cheque">Cheque</option>
+                        <option value="carne">Crediário / Carnê</option>
+                    </select>
+                </div>
+
+                <div class="parcelamento-gasto">
+                    <label for="parcelamento-novo_gasto">Parcelamento</label>
+                    <input type="number" id="parcelamento-novo_gasto" name="parcelamento-gasto" min="0">
+                </div>
+
+                <div class="botao-gasto">
+
+                    <div class="comprovante-gasto">
+                        <label class="extrato">Comprovante</label>
+                        <input type="file" id="comprovante-novo_gasto" name="comprovante-gasto" accept="image/*,.pdf">
+                        <label for="comprovante-novo_gasto" class="botao-comprovante"></label> 
+                    </div>
+                    <button type="button" class="botao_cancelar-novo_gasto">Cancelar</button>
+                    <button type="submit" class="botao_salvar-novo_gasto">Salvar gasto</button>
+                </div>
+            </form>
+        </div>
+    </aside>
+    
+</body>
+</html>
